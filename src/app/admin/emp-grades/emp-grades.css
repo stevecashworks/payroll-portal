@@ -1,0 +1,726 @@
+.emp-grades-page {
+  width: 100%;
+  padding: 32px;
+  box-sizing: border-box;
+}
+
+/* =========================
+   HEADER
+========================= */
+
+.emp-grades-heading {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 24px;
+  margin-bottom: 24px;
+}
+
+.emp-grades-eyebrow {
+  display: block;
+  margin-bottom: 7px;
+  color: #64748b;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+}
+
+.emp-grades-heading h1 {
+  margin: 0;
+  color: #111827;
+  font-size: 30px;
+  font-weight: 750;
+  line-height: 1.2;
+}
+
+.emp-grades-heading p {
+  margin: 8px 0 0;
+  color: #64748b;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+/* =========================
+   HEADER ACTIONS
+========================= */
+
+.emp-grades-heading-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.emp-grade-count {
+  min-height: 40px;
+  padding: 0 13px;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  border: 1px solid #e2e8f0;
+  border-radius: 9px;
+  background: #ffffff;
+  color: #475569;
+  font-size: 12px;
+  font-weight: 600;
+  box-sizing: border-box;
+}
+
+.emp-grade-count svg {
+  color: #64748b;
+}
+
+.import-emp-grade-button,
+.add-emp-grade-button {
+  min-height: 40px;
+  padding: 0 14px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  border-radius: 9px;
+  font-size: 12px;
+  font-weight: 650;
+  text-decoration: none;
+  box-sizing: border-box;
+  cursor: pointer;
+}
+
+.import-emp-grade-button {
+  border: 1px solid #dbe3ec;
+  background: #ffffff;
+  color: #334155;
+}
+
+.import-emp-grade-button:hover {
+  background: #f8fafc;
+  border-color: #cbd5e1;
+}
+
+.import-emp-grade-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.add-emp-grade-button {
+  border: 1px solid #111827;
+  background: #111827;
+  color: #ffffff;
+}
+
+.add-emp-grade-button:hover {
+  background: #1f2937;
+}
+
+/* =========================
+   IMPORT INFORMATION
+========================= */
+
+.emp-grade-import-info {
+  min-height: 42px;
+  padding: 10px 13px;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin-bottom: 16px;
+  border: 1px solid #e2e8f0;
+  border-radius: 9px;
+  background: #f8fafc;
+  color: #64748b;
+  font-size: 12px;
+  line-height: 1.5;
+  box-sizing: border-box;
+}
+
+.emp-grade-import-info svg {
+  flex-shrink: 0;
+  color: #64748b;
+}
+
+.emp-grade-import-info strong {
+  color: #334155;
+  font-weight: 650;
+  margin-left: 2px;
+}
+
+/* =========================
+   TOOLBAR
+========================= */
+
+.emp-grades-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 16px;
+}
+
+.emp-grade-search {
+  width: 360px;
+  height: 42px;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 0 13px;
+  border: 1px solid #e2e8f0;
+  border-radius: 9px;
+  background: #ffffff;
+  box-sizing: border-box;
+}
+
+.emp-grade-search:focus-within {
+  border-color: #94a3b8;
+  box-shadow: 0 0 0 3px
+    rgba(148, 163, 184, 0.1);
+}
+
+.emp-grade-search svg {
+  flex-shrink: 0;
+  color: #94a3b8;
+}
+
+.emp-grade-search input {
+  width: 100%;
+  height: 100%;
+  padding: 0;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  color: #1e293b;
+  font-size: 13px;
+}
+
+.emp-grade-search input::placeholder {
+  color: #94a3b8;
+}
+
+/* =========================
+   ALERTS
+========================= */
+
+.emp-grades-alert {
+  width: 100%;
+  margin-bottom: 16px;
+  padding: 12px 14px;
+  border-radius: 9px;
+  font-size: 13px;
+  line-height: 1.5;
+  box-sizing: border-box;
+}
+
+.emp-grades-alert.error {
+  border: 1px solid #fecaca;
+  background: #fef2f2;
+  color: #b91c1c;
+}
+
+.emp-grades-alert.success {
+  border: 1px solid #bbf7d0;
+  background: #f0fdf4;
+  color: #15803d;
+}
+
+/* =========================
+   TABLE
+========================= */
+
+.emp-grades-table-container {
+  width: 100%;
+  overflow-x: auto;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  background: #ffffff;
+}
+
+.emp-grades-table {
+  width: 100%;
+  min-width: 760px;
+  border-collapse: collapse;
+}
+
+.emp-grades-table thead {
+  background: #f8fafc;
+}
+
+.emp-grades-table th {
+  height: 46px;
+  padding: 0 16px;
+  border-bottom: 1px solid #e5e7eb;
+  color: #64748b;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  text-align: left;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.emp-grades-table td {
+  height: 64px;
+  padding: 10px 16px;
+  border-bottom: 1px solid #f1f5f9;
+  color: #475569;
+  font-size: 13px;
+  vertical-align: middle;
+}
+
+.emp-grades-table tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+.emp-grades-table tbody tr:hover {
+  background: #fafafa;
+}
+
+/* =========================
+   CODE
+========================= */
+
+.emp-grade-code {
+  display: inline-flex;
+  align-items: center;
+  min-height: 28px;
+  padding: 0 9px;
+  border: 1px solid #e2e8f0;
+  border-radius: 7px;
+  background: #f8fafc;
+  color: #334155;
+  font-family: monospace;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+/* =========================
+   GRADE INFO
+========================= */
+
+.emp-grade-info {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.emp-grade-avatar {
+  width: 34px;
+  height: 34px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  border-radius: 9px;
+  background: #f1f5f9;
+  color: #475569;
+}
+
+.emp-grade-info strong {
+  color: #1e293b;
+  font-size: 13px;
+  font-weight: 650;
+}
+
+/* =========================
+   ACTIONS
+========================= */
+
+.emp-grade-actions {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.emp-grade-action {
+  width: 32px;
+  height: 32px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #e2e8f0;
+  border-radius: 7px;
+  background: #ffffff;
+  cursor: pointer;
+  text-decoration: none;
+  transition:
+    background 0.15s ease,
+    border-color 0.15s ease,
+    color 0.15s ease;
+}
+
+.emp-grade-action.view {
+  color: #475569;
+}
+
+.emp-grade-action.view:hover {
+  border-color: #cbd5e1;
+  background: #f8fafc;
+  color: #111827;
+}
+
+.emp-grade-action.edit {
+  color: #475569;
+}
+
+.emp-grade-action.edit:hover {
+  border-color: #cbd5e1;
+  background: #f8fafc;
+  color: #111827;
+}
+
+.emp-grade-action.delete {
+  color: #dc2626;
+}
+
+.emp-grade-action.delete:hover {
+  border-color: #fecaca;
+  background: #fef2f2;
+  color: #b91c1c;
+}
+
+.emp-grade-action.delete:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+/* =========================
+   TABLE LOADING / EMPTY
+========================= */
+
+.emp-grade-table-state {
+  height: 180px !important;
+  color: #94a3b8 !important;
+  text-align: center !important;
+  vertical-align: middle !important;
+}
+
+.emp-grade-table-state svg {
+  margin-right: 7px;
+  vertical-align: middle;
+}
+
+/* =========================
+   SPINNER
+========================= */
+
+.emp-grade-spinner {
+  animation: emp-grade-spin 0.8s linear infinite;
+}
+
+@keyframes emp-grade-spin {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 900px) {
+  .emp-grades-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .emp-grades-heading-actions {
+    width: 100%;
+  }
+
+  .emp-grade-count {
+    margin-right: auto;
+  }
+}
+
+@media (max-width: 640px) {
+  .emp-grades-page {
+    padding: 20px;
+  }
+
+  .emp-grades-heading h1 {
+    font-size: 25px;
+  }
+
+  .emp-grades-heading-actions {
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr;
+  }
+
+  .emp-grade-count,
+  .import-emp-grade-button,
+  .add-emp-grade-button {
+    width: 100%;
+  }
+
+  .emp-grade-count {
+    justify-content: center;
+  }
+
+  .emp-grade-import-info {
+    align-items: flex-start;
+  }
+
+  .emp-grades-toolbar {
+    width: 100%;
+  }
+
+  .emp-grade-search {
+    width: 100%;
+  }
+}
+/* =========================
+   ADD GRADE PAGE
+========================= */
+
+.emp-grade-form-page {
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 32px;
+  box-sizing: border-box;
+}
+
+.emp-grade-form-header {
+  margin-bottom: 24px;
+}
+
+.emp-grade-back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  margin-bottom: 24px;
+  color: #64748b;
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.emp-grade-back-link:hover {
+  color: #111827;
+}
+
+.emp-grade-form-header h1 {
+  margin: 0;
+  color: #111827;
+  font-size: 30px;
+  font-weight: 750;
+  line-height: 1.2;
+}
+
+.emp-grade-form-header p {
+  margin: 8px 0 0;
+  color: #64748b;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+/* =========================
+   FORM CARD
+========================= */
+
+.emp-grade-form-card {
+  padding: 26px;
+  border: 1px solid #e5e7eb;
+  border-radius: 14px;
+  background: #ffffff;
+  box-sizing: border-box;
+}
+
+.emp-grade-form-card-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 26px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.emp-grade-form-icon {
+  width: 42px;
+  height: 42px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  border-radius: 10px;
+  background: #f1f5f9;
+  color: #475569;
+}
+
+.emp-grade-form-card-header h2 {
+  margin: 0;
+  color: #1e293b;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.emp-grade-form-card-header p {
+  margin: 4px 0 0;
+  color: #94a3b8;
+  font-size: 12px;
+}
+
+/* =========================
+   FORM
+========================= */
+
+.emp-grade-form {
+  display: flex;
+  flex-direction: column;
+}
+
+.emp-grade-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px 18px;
+}
+
+.emp-grade-form-field {
+  display: flex;
+  flex-direction: column;
+}
+
+.emp-grade-form-field label {
+  margin-bottom: 8px;
+  color: #334155;
+  font-size: 13px;
+  font-weight: 650;
+}
+
+.emp-grade-form-field label span {
+  margin-left: 3px;
+  color: #dc2626;
+}
+
+.emp-grade-form-field input {
+  width: 100%;
+  height: 44px;
+  padding: 0 13px;
+  border: 1px solid #dbe3ec;
+  border-radius: 9px;
+  outline: none;
+  background: #ffffff;
+  color: #111827;
+  font-size: 13px;
+  box-sizing: border-box;
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.emp-grade-form-field input:focus {
+  border-color: #94a3b8;
+  box-shadow: 0 0 0 3px
+    rgba(148, 163, 184, 0.12);
+}
+
+.emp-grade-form-field input:disabled {
+  background: #f8fafc;
+  cursor: not-allowed;
+}
+
+.emp-grade-form-field input::placeholder {
+  color: #94a3b8;
+}
+
+.emp-grade-form-field small {
+  margin-top: 6px;
+  color: #94a3b8;
+  font-size: 11px;
+}
+
+.emp-grade-description-field {
+  grid-column: 1 / -1;
+}
+
+/* =========================
+   FORM ACTIONS
+========================= */
+
+.emp-grade-form-actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 28px;
+  padding-top: 20px;
+  border-top: 1px solid #f1f5f9;
+}
+
+.emp-grade-cancel-button,
+.emp-grade-save-button {
+  min-height: 42px;
+  padding: 0 16px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  border-radius: 9px;
+  font-size: 13px;
+  font-weight: 650;
+  text-decoration: none;
+  box-sizing: border-box;
+  cursor: pointer;
+}
+
+.emp-grade-cancel-button {
+  border: 1px solid #e2e8f0;
+  background: #ffffff;
+  color: #475569;
+}
+
+.emp-grade-cancel-button:hover {
+  background: #f8fafc;
+}
+
+.emp-grade-save-button {
+  border: 1px solid #111827;
+  background: #111827;
+  color: #ffffff;
+}
+
+.emp-grade-save-button:hover {
+  background: #1f2937;
+}
+
+.emp-grade-save-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 640px) {
+  .emp-grade-form-page {
+    padding: 20px;
+  }
+
+  .emp-grade-form-header h1 {
+    font-size: 25px;
+  }
+
+  .emp-grade-form-card {
+    padding: 20px;
+  }
+
+  .emp-grade-form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .emp-grade-description-field {
+    grid-column: auto;
+  }
+
+  .emp-grade-form-actions {
+    flex-direction: column-reverse;
+    align-items: stretch;
+  }
+
+  .emp-grade-cancel-button,
+  .emp-grade-save-button {
+    width: 100%;
+  }
+}
